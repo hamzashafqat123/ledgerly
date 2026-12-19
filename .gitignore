@@ -1,0 +1,35 @@
+# Dependencies
+/vendor
+/node_modules
+
+# Environment and secrets
+.env
+.env.backup
+.env.production
+/auth.json
+
+# Local database and build output
+/database/*.sqlite
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+/api.json
+
+# Tooling caches
+.phpunit.result.cache
+/.phpunit.cache
+.phpactor.json
+_ide_helper.php
+
+# Editors and OS
+/.idea
+/.vscode
+/.zed
+/.cursor/
+/.codex
+/.nova
+.DS_Store
+Thumbs.db
+*.log
